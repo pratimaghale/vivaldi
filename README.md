@@ -8,6 +8,19 @@ Vivaldi is a prototype for a mobile app that helps women track their menstrual c
 
 ---
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="screenshots/health-tab.png" width="180"/><br/><sub>Health tab</sub></td>
+    <td align="center"><img src="screenshots/log-health-record.png" width="180"/><br/><sub>Log health record</sub></td>
+    <td align="center"><img src="screenshots/flows-tab.png" width="180"/><br/><sub>Flows tab</sub></td>
+    <td align="center"><img src="screenshots/log-period.png" width="180"/><br/><sub>Log period</sub></td>
+  </tr>
+</table>
+
+---
+
 ## What it does
 
 **Health tab**
